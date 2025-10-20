@@ -1,0 +1,19 @@
+# Global Energy Data Analysis - Python Dependencies
+
+# Data manipulation and analysis
+pandas==2.1.4
+numpy==1.26.2
+
+# Database connectivity
+SQLAlchemy==2.0.23
+
+# Data visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Jupyter notebook support
+jupyter==1.0.0
+ipykernel==6.27.1
+
+# Additional utilities
+openpyxl==3.1.2
